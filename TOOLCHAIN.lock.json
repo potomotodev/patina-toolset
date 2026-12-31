@@ -1,0 +1,33 @@
+{
+  "fork": "potomotodev/patina-toolset",
+  "upstream": {
+    "repository": "Kim2091/patina-toolset",
+    "commit": "57d4a6267250df38dd616475400ac840df983fdc"
+  },
+  "toolchain": {
+    "python": "==3.13.*",
+    "uv_lock": {
+      "file": "uv.lock",
+      "sha256": "5b2d067d7b84519a857d02d40897b7c02a5e808b4c3daabf9c91efefe2bbe875"
+    },
+    "bc7enc_rdo": {
+      "repository": "richgel999/bc7enc_rdo",
+      "commit": "b9438627eef73a1157e84201b6fa6eb2ffd6d9f0",
+      "tarball_sha256": "bbb33d1dbb6178a3a2c044956c3cc0b8ea9fc2f2903824379dd86f87d53b64c6"
+    },
+    "blender": {
+      "version": "5.2.6",
+      "filename": "blender-5.2.6-linux-x64.tar.xz",
+      "sha256": "cb46b4a3f2cb033e4a1813d024ca5b184bd8738194e5aca8e6d313cd8a4cde4e"
+    },
+    "offline_cache_note": "Pre-download bc7enc_rdo and Blender archives into toolchain/downloads/ and run `uv sync --frozen --offline` once wheels are cached."
+  },
+  "companion": {
+    "bloodlathe": {
+      "fork": "potomotodev/bloodlathe",
+      "upstream": "Sstobo/bloodlathe",
+      "base_commit": "8c72c366a2272f6547c8d1011f8f5242d1ff0ea5",
+      "bridge_command": "./bloodlathe patina <NAME>"
+    }
+  }
+}
